@@ -22,7 +22,7 @@ def test_atraso_prolongado(dias, esperado):
 
 @pytest.mark.parametrize("perfil", ["professor", " Professor", "PROFESSOR"])
 def test_desconto_professor(perfil):
-    assert calcular_multa_atraso(4, perfil) == pytest.approx(30.0)
+    assert calcular_multa_atraso(4, perfil) == pytest.approx(3.0)
     assert calcular_multa_atraso(10, perfil) == pytest.approx(17.5)
 
 @pytest.mark.parametrize("perfil", ["funcionario", " Funcionario", "FUNCIONARIO"])
